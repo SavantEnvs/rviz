@@ -1,0 +1,11 @@
+project: savantenvs/rviz
+target: yaml_config
+
+cmds:
+  - cmd: /mayhem/fuzz_yaml_config
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/yaml_config/testsuite

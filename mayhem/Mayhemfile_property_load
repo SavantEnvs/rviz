@@ -1,0 +1,11 @@
+project: savantenvs/rviz
+target: property_load
+
+cmds:
+  - cmd: /mayhem/fuzz_property_load
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/property_load/testsuite

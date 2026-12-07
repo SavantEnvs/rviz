@@ -1,0 +1,11 @@
+project: savantenvs/rviz
+target: mesh_loader
+
+cmds:
+  - cmd: /mayhem/fuzz_mesh_loader
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mesh_loader/testsuite

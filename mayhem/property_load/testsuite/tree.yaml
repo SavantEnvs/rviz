@@ -1,0 +1,11 @@
+Value: ignored
+Enabled: false
+Queue Size: 42
+Alpha: 0.5
+Topic: /fuzz/path
+Pose Style: Arrows
+Fixed Frame: base_link
+Offset:
+  Position: 1; 2.5; -3
+  Orientation: 0; 0; 0.7071; 0.7071
+Color: 255; 0; 127

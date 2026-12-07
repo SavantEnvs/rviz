@@ -1,0 +1,11 @@
+project: savantenvs/rviz
+target: path_display
+
+cmds:
+  - cmd: /mayhem/fuzz_path_display
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/path_display/testsuite
